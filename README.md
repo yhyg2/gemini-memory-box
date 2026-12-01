@@ -4,6 +4,8 @@
 
 导出在浏览器本机完成，ZIP 提供离线 HTML、Markdown 和原始 JSON，并保留消息与附件的对应关系。
 
+使用 DeepSeek 的读者可前往 [回忆匣 · DeepSeek](deepseek/)，下载安装包并查看上下文接续说明。
+
 ## 安装
 
 下面以电脑端 Chrome 和脚本猫（ScriptCat）为例。
