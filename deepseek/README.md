@@ -1,8 +1,10 @@
 # 回忆匣 · DeepSeek 1.0.0
 
+> DeepSeek 版已迁至独立仓库，后续版本和使用说明在新仓库发布。[回忆匣 · DeepSeek](https://github.com/yhyg2/deepseek-memory-box)
+
 把当前 DeepSeek 对话中可读取的历史与附件带到新窗口，接着已有的要求、决定和进度继续。脚本在浏览器本机生成 ZIP，保留 Markdown、离线阅读页和结构化的对话数据。
 
-[下载 DeepSeek 版 ZIP 安装包](deepseek-memory-box-1.0.0.zip?raw=true)
+[下载 DeepSeek 版 ZIP 安装包](https://raw.githubusercontent.com/yhyg2/deepseek-memory-box/5ceabb9c9d584d1cdd59f5ca3b836e014616617e/deepseek-memory-box-1.0.0.zip)
 
 ## 安装和导出
 

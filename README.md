@@ -4,7 +4,7 @@
 
 导出在浏览器本机完成，ZIP 提供离线 HTML、Markdown 和原始 JSON，并保留消息与附件的对应关系。
 
-使用 DeepSeek 的读者可前往 [回忆匣 · DeepSeek](deepseek/)，下载安装包并查看上下文接续说明。
+DeepSeek 版已迁至独立仓库，可在那里下载 ZIP 安装包并查看上下文接续说明。[回忆匣 · DeepSeek](https://github.com/yhyg2/deepseek-memory-box)
 
 ## 安装
 
